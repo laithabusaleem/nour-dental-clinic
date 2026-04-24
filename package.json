@@ -1,0 +1,10 @@
+{
+  "name": "nour-dental-clinic",
+  "private": true,
+  "scripts": {
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^48.0.0"
+  }
+}
